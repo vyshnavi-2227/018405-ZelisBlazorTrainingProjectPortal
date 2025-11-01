@@ -1,0 +1,133 @@
+﻿@*
+@page "/technologies/details/{Tid:int}"
+<h3>Details</h3>
+
+
+@if (technology == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <table class="table">
+        <tr>
+            <th>Technology Id</th>
+            <td>@technology.TechnologyId</td>
+        </tr>
+        <tr>
+            <th>Technology Name</th>
+            <td>@technology.TechName</td>
+        </tr>
+        <tr>
+            <th>Level</th>
+            <td>@technology.TechLevel</td>
+        </tr>
+        <tr>
+            <th>Duration</th>
+            <td>@technology.Duration</td>
+        </tr>
+    </table>
+
+}
+
+<a href="/technologies">Back to List</a>
+*@
+@page "/technologies/details/{Tid:int}"
+
+<div class="details-wrapper">
+    <h3>Details</h3>
+
+    @if (technology == null)
+    {
+        <p class="loading">Loading...</p>
+    }
+    else
+    {
+        <table class="details-table">
+            <tr>
+                <th>Technology Id</th>
+                <td>@technology.TechnologyId</td>
+            </tr>
+            <tr>
+                <th>Technology Name</th>
+                <td>@technology.TechName</td>
+            </tr>
+            <tr>
+                <th>Level</th>
+                <td>@technology.TechLevel</td>
+            </tr>
+            <tr>
+                <th>Duration</th>
+                <td>@technology.Duration</td>
+            </tr>
+        </table>
+    }
+
+    <a href="/technologies" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .details-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 700px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .details-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+        .details-table th {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 0.85rem 1rem;
+            text-align: left;
+            width: 30%;
+        }
+
+        .details-table td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #e0e0e0;
+            background-color: #ffffff;
+        }
+
+        .details-table tr:hover td {
+            background-color: #eaf2fb;
+        }
+
+    .back-link {
+        display: inline-block;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

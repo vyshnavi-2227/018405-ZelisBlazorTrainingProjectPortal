@@ -1,0 +1,165 @@
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\appsettings.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.staticwebassets.endpoints.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.exe
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.deps.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.runtimeconfig.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.pdb
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Azure.Core.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Azure.Identity.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.ClientModel.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerLibrary.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\bin\Debug\net8.0\TrainerLibrary.pdb
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.csproj.AssemblyReference.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.AssemblyInfoInputs.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.AssemblyInfo.cs
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.csproj.CoreCompileInputs.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\scopedcss\bundle\TrainerWebApi.styles.css
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerW.1C2E663C.Up2Date
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\refint\TrainerWebApi.dll
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.pdb
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.genruntimeconfig.cache
+C:\Dotnet\DAY13\Zelis Training Portal using DotNet Full Stack and Azure\TrainerWebApi\obj\Debug\net8.0\ref\TrainerWebApi.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\appsettings.Development.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\appsettings.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.staticwebassets.endpoints.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.exe
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.deps.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.runtimeconfig.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerWebApi.pdb
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Azure.Core.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Azure.Identity.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.ClientModel.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerLibrary.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\bin\Debug\net8.0\TrainerLibrary.pdb
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.csproj.AssemblyReference.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.AssemblyInfoInputs.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.AssemblyInfo.cs
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.csproj.CoreCompileInputs.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\scopedcss\bundle\TrainerWebApi.styles.css
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerW.1C2E663C.Up2Date
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\refint\TrainerWebApi.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.pdb
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\TrainerWebApi.genruntimeconfig.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainerWebApi\obj\Debug\net8.0\ref\TrainerWebApi.dll

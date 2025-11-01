@@ -1,0 +1,186 @@
+﻿@*
+@page "/trainers/edit/{TrainerId:int}"
+<h3>Edit</h3>
+
+@if (Trainer == null)
+{
+    <p> Loading.......</p>
+}
+else
+{
+    <EditForm Model="@Trainer">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <label>Trainer Id: </label>
+        <label> @Trainer.TrainerId </label>
+        <br />
+        <ValidationMessage For="@(() => Trainer.TrainerId)" />
+        <label>Trainer Name: </label>
+        <InputText @bind-Value="Trainer.TrainerName"> </InputText>
+        <ValidationMessage For="@(() => Trainer.TrainerName)" />
+        <br />
+        <label>Type: </label>
+        <InputText @bind-Value="Trainer.TrainerType"> </InputText>
+        <ValidationMessage For="@(() => Trainer.TrainerType)" />
+        <br />
+        <label>Email: </label>
+        <InputText @bind-Value="Trainer.Email"> </InputText>
+        <ValidationMessage For="@(() => Trainer.Email)" />
+        <br />
+        <label>Phone: </label>
+        <InputText @bind-Value="Trainer.Phone"> </InputText>
+        <ValidationMessage For="@(() => Trainer.Phone)" />
+        <br />
+        <button class="btn btn-primary" @onclick="UpdateTrainer">Update Trainer</button>
+    </EditForm>
+    <a href="/employees">Back to List</a>
+}
+*@
+@page "/trainers/edit/{TrainerId:int}"
+
+<div class="form-wrapper">
+    <h3>Edit</h3>
+
+    @if (Trainer == null)
+    {
+        <p class="loading">Loading.......</p>
+    }
+    else
+    {
+        <EditForm Model="@Trainer">
+            <DataAnnotationsValidator />
+            <ValidationSummary />
+
+            <div class="form-group">
+                <label>Trainer Id:</label>
+                <label class="readonly">@Trainer.TrainerId</label>
+                <ValidationMessage For="@(() => Trainer.TrainerId)" />
+            </div>
+
+            <div class="form-group">
+                <label>Trainer Name:</label>
+                <InputText @bind-Value="Trainer.TrainerName" class="input-control" />
+                <ValidationMessage For="@(() => Trainer.TrainerName)" />
+            </div>
+
+            <div class="form-group">
+                <label>Type:</label>
+                <InputText @bind-Value="Trainer.TrainerType" class="input-control" />
+                <ValidationMessage For="@(() => Trainer.TrainerType)" />
+            </div>
+
+            <div class="form-group">
+                <label>Email:</label>
+                <InputText @bind-Value="Trainer.Email" class="input-control" />
+                <ValidationMessage For="@(() => Trainer.Email)" />
+            </div>
+
+            <div class="form-group">
+                <label>Phone:</label>
+                <InputText @bind-Value="Trainer.Phone" class="input-control" />
+                <ValidationMessage For="@(() => Trainer.Phone)" />
+            </div>
+
+            <button class="btn-submit" @onclick="UpdateTrainer">Update Trainer</button>
+        </EditForm>
+
+        <a href="/trainers" class="back-link">Back to List</a>
+    }
+</div>
+
+<style>
+    .form-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 600px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .form-group {
+        margin-bottom: 1.2rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.4rem;
+        color: #1a3c6e;
+        font-weight: 500;
+    }
+
+    .readonly {
+        background-color: #eaf2fb;
+        padding: 0.6rem 1rem;
+        border-radius: 6px;
+        display: inline-block;
+        font-weight: 500;
+        color: #1a3c6e;
+    }
+
+    .input-control {
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid #cfd8e3;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        background-color: #ffffff;
+    }
+
+        .input-control:focus {
+            outline: none;
+            border-color: #1a3c6e;
+            box-shadow: 0 0 0 2px rgba(26, 60, 110, 0.2);
+        }
+
+    .btn-submit {
+        background-color: #1a3c6e;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 6px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+        .btn-submit:hover {
+            background-color: #0f2a4c;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 1.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+    .validation-message {
+        color: #dc3545;
+        font-size: 0.85rem;
+        margin-top: 0.3rem;
+    }
+</style>
+

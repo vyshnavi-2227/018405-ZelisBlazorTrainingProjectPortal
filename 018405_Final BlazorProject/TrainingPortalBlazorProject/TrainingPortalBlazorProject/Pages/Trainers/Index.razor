@@ -1,0 +1,186 @@
+﻿@*
+@page "/trainers"
+<h3>Index</h3>
+
+
+<a href="/trainers/create">Create New</a>
+<AuthorizeView>
+<Authorized>
+@if (Trainers == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Trainer ID</th>
+                <th>Trainer Name</th>
+                <th>Type</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var trainer in Trainers)
+            {
+                <tr>
+                    <td>@trainer.TrainerId</td>
+                    <td>@trainer.TrainerName</td>
+                    <td>@trainer.TrainerType</td>
+                    <td>@trainer.Email</td>
+                    <td>@trainer.Phone</td>
+                    <td>
+                        <a href="/trainers/details/@trainer.TrainerId">Details</a> |
+                        <a href="/trainers/edit/@trainer.TrainerId">Edit</a> |
+                        <a href="/trainers/delete/@trainer.TrainerId">Delete</a>|
+                        <a href="/trainers/type/@trainer.TrainerType">Type</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+        }
+    </Authorized>
+    <NotAuthorized>
+        <p>You must be logged in to view data.</p>
+    </NotAuthorized>
+</AuthorizeView>
+*@
+
+@page "/trainers"
+
+<div class="page-wrapper">
+    <h3>Index</h3>
+    <a href="/trainers/create">Create New</a>
+
+    <AuthorizeView>
+        <Authorized>
+            @if (Trainers == null)
+            {
+                <p class="loading"><em>Loading...</em></p>
+            }
+            else
+            {
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Trainer ID</th>
+                            <th>Trainer Name</th>
+                            <th>Type</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var trainer in Trainers)
+                        {
+                            <tr>
+                                <td>@trainer.TrainerId</td>
+                                <td>@trainer.TrainerName</td>
+                                <td>@trainer.TrainerType</td>
+                                <td>@trainer.Email</td>
+                                <td>@trainer.Phone</td>
+                                <td>
+                                    <a href="/trainers/details/@trainer.TrainerId">Details</a> |
+                                    <a href="/trainers/edit/@trainer.TrainerId">Edit</a> |
+                                    <a href="/trainers/delete/@trainer.TrainerId">Delete</a> |
+                                    <a href="/trainers/type/@trainer.TrainerType">Type</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        </Authorized>
+        <NotAuthorized>
+            <p class="not-authorized">You must be logged in to view data.</p>
+        </NotAuthorized>
+    </AuthorizeView>
+</div>
+
+<style>
+    .page-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    a[href="/trainers/create"] {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        padding: 0.6rem 1.2rem;
+        background-color: #1a3c6e;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: background-color 0.3s ease;
+    }
+
+        a[href="/trainers/create"]:hover {
+            background-color: #0f2a4c;
+        }
+
+    .styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+        .styled-table thead {
+            background-color: #1a3c6e;
+            color: white;
+        }
+
+        .styled-table th,
+        .styled-table td {
+            padding: 0.85rem 1rem;
+            text-align: left;
+        }
+
+        .styled-table tbody tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+            .styled-table tbody tr:hover {
+                background-color: #eaf2fb;
+            }
+
+    td a {
+        margin-right: 0.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        td a:hover {
+            text-decoration: underline;
+        }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+    }
+
+    .not-authorized {
+        color: #dc3545;
+        font-weight: bold;
+    }
+</style>
+

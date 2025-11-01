@@ -1,0 +1,1097 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineeindex.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineeindex.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineeindex.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineeindex.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\byemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\byemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bystatus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bystatus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineedelete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineedelete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineeedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineeedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bytechnology.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bytechnology.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bytrainer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bytrainer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\bytype.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\bytype.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\technologiesbylevel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\technologiesbylevel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\employees\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\employees\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineeedit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineeedit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineedetails.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineedetails.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineedelete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineedelete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\traineecreate.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\traineecreate.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bytrainer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bytrainer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bytechnology.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bytechnology.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\bystatus.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\bystatus.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainings\\byemployee.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainings\\byemployee.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\trainers\\bytype.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\trainers\\bytype.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\technologiesbylevel.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\technologiesbylevel.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\pages\\technologies\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\pages\\technologies\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C7835ED-B769-2F7C-26F7-8912FF950948}|..\\EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\blazor\\018405_final blazorproject\\employeewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|c:\\blazor\\018405_final blazorproject\\trainingportalblazorproject\\trainingportalblazorproject\\models\\trainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C53BA62-F144-4968-8A0F-3CD399EB50A9}|TrainingPortalBlazorProject\\TrainingPortalBlazorProject.csproj|solutionrelative:trainingportalblazorproject\\models\\trainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D3E035-A12A-3956-E70F-8040E30380B4}|..\\TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\018405_final blazorproject\\trainingwebapi\\controllers\\traineecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D3E035-A12A-3956-E70F-8040E30380B4}|..\\TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\018405_final blazorproject\\trainingwebapi\\controllers\\trainingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ByEmployee.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:40:26.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TraineeDelete.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwJEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:11:32.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TraineeIndex.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:38:29.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:57:46.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwIQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:26:34.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Create.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:53:49.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TraineeIndex.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeIndex.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwKIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T04:38:00.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TraineeEdit.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwKkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:04:00.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ByStatus.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwIUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:01:45.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Home.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Home.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Home.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T12:52:32.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwJQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:30:51.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TraineeDetails.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwHMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T04:50:15.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Traineecreate.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAcwMAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T04:40:09.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ByTechnology.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAcwIwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:41:11.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ByTrainer.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAcwIwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:57:09.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwH8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T04:53:28.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwJ8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:14.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ByType.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAcwKEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:06.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAcwJ4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:14:19.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Create.razor",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAYwL0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T11:56:33.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAYwMsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T04:37:54.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAcwL8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:05:57.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAcwLgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:24.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:22:45.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TechnologiesByLevel.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAcwIcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:36:30.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAcwL8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:40:05.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAcwKcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T09:37:12.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAcwIwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:20.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAcwJsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:08.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAcwLgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:55:28.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Create.razor",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:37:44.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwIQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:28:47.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAcwJ0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T10:32:46.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAcwIsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T09:37:14.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAYwLcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T07:28:29.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAcwJ4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:37:52.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:40:27.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:37:57.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TraineeEdit.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:04:23.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Traineecreate.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Traineecreate.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:41:22.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:40:11.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Employees\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:40:23.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TraineeDetails.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:50:44.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:58:29.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TraineeDelete.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:11:53.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:53:41.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Delete.razor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:14:33.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\Edit.razor.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:06:07.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ByTrainer.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTrainer.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:57:13.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ByStatus.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByStatus.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:02:38.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ByEmployee.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByEmployee.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:40:55.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ByTechnology.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainings\\ByTechnology.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:44:45.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:55:30.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:55:26.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:55:19.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:55:12.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\Create.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:55:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ByType.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Trainers\\ByType.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:54:56.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "TechnologiesByLevel.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\TechnologiesByLevel.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:54:01.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:53:58.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:53:56.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:53:54.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Pages\\Technologies\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:53:52.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "..\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:21:41.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Trainee.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Models\\Trainee.cs",
+              "RelativeDocumentMoniker": "TrainingPortalBlazorProject\\Models\\Trainee.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingPortalBlazorProject\\TrainingPortalBlazorProject\\Models\\Trainee.cs",
+              "RelativeToolTip": "TrainingPortalBlazorProject\\Models\\Trainee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:54:52.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "TraineeController.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "RelativeDocumentMoniker": "..\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "RelativeToolTip": "..\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwGUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:46:33.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "TrainingController.cs",
+              "DocumentMoniker": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "RelativeDocumentMoniker": "..\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "ToolTip": "C:\\BLAZOR\\018405_Final BlazorProject\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "RelativeToolTip": "..\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowFYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:46:33.428Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

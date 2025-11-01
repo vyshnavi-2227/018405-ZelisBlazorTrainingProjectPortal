@@ -1,0 +1,154 @@
+﻿@*
+@page "/technologies/create"
+<h3>Create</h3>
+
+<EditForm Model="@technology">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+    <label>Technology Id: </label>
+    <InputNumber @bind-Value="technology.TechnologyId"> </InputNumber>
+    <br />
+    <ValidationMessage For="@(() => technology.TechnologyId)" />
+    <label>Technology Name: </label>
+    <InputText @bind-Value="technology.TechName"> </InputText>
+    <ValidationMessage For="@(() => technology.TechName)" />
+    <br />
+    <label>Level: </label>
+    <InputText @bind-Value="technology.TechLevel"> </InputText>
+    <ValidationMessage For="@(() => technology.TechLevel)" />
+    <br />
+    <label>Level: </label>
+    @* <InputText @bind-Value="technology.Level" /> *@
+   @* <InputSelect @bind-Value="technology.Level">
+    <option value="">-- Select Level --</option>
+    <option value="B">Beginner</option>
+    <option value="I">Intermediate</option>
+    <option value="A">Advanced</option>
+     </InputSelect>
+     <label>Duraion: </label>
+    <InputNumber @bind-Value="technology.Duration"> </InputNumber>
+    <ValidationMessage For="@(() => technology.Duration)" />
+    <br />
+    <button class="btn btn-primary" @onclick="SaveTechnology">Create</button>
+</EditForm>
+<a href="/technologies">Back to List</a>
+*@
+@page "/technologies/create"
+
+<div class="form-wrapper">
+    <h3>Create</h3>
+
+    <EditForm Model="@technology">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="form-group">
+            <label>Technology Id:</label>
+            <InputNumber @bind-Value="technology.TechnologyId" class="input-control" />
+            <ValidationMessage For="@(() => technology.TechnologyId)" />
+        </div>
+
+        <div class="form-group">
+            <label>Technology Name:</label>
+            <InputText @bind-Value="technology.TechName" class="input-control" />
+            <ValidationMessage For="@(() => technology.TechName)" />
+        </div>
+
+        <div class="form-group">
+            <label>Level:</label>
+            <InputText @bind-Value="technology.TechLevel" class="input-control" />
+            <ValidationMessage For="@(() => technology.TechLevel)" />
+        </div>
+
+        <div class="form-group">
+            <label>Duration:</label>
+            <InputNumber @bind-Value="technology.Duration" class="input-control" />
+            <ValidationMessage For="@(() => technology.Duration)" />
+        </div>
+
+        <button class="btn-submit" @onclick="SaveTechnology">Create</button>
+    </EditForm>
+
+    <a href="/technologies" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .form-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 600px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .form-group {
+        margin-bottom: 1.2rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.4rem;
+        color: #1a3c6e;
+        font-weight: 500;
+    }
+
+    .input-control {
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid #cfd8e3;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        background-color: #ffffff;
+    }
+
+        .input-control:focus {
+            outline: none;
+            border-color: #1a3c6e;
+            box-shadow: 0 0 0 2px rgba(26, 60, 110, 0.2);
+        }
+
+    .btn-submit {
+        background-color: #1a3c6e;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 6px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+        .btn-submit:hover {
+            background-color: #0f2a4c;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 1.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+    .validation-message {
+        color: #dc3545;
+        font-size: 0.85rem;
+        margin-top: 0.3rem;
+    }
+</style>

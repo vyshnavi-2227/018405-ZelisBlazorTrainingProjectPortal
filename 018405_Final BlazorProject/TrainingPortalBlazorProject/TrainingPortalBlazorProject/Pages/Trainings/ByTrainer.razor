@@ -1,0 +1,141 @@
+﻿@*
+@page "/trainings/bytrainer/{trainerid:int}"
+<h3>ByTrainer</h3>
+
+@if (trainings == null)
+{
+    <p><em>No trainings done by the trainer</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Training ID</th>
+                <th>Trainer ID</th>
+                <th>Technology ID</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var training in trainings)
+            {
+                <tr>
+                    <td>@training.TrainingId</td>
+                    <td>@training.TrainerId</td>
+                    <td>@training.TechnologyId</td>
+                    <td>@training.StartDate</td>
+                    <td>@training.EndDate</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a href="/trainings">Back to List</a>
+*@
+@page "/trainings/bytrainer/{trainerid:int}"
+
+<div class="page-wrapper">
+    <h3>Trainings By Trainer</h3>
+
+    @if (trainings == null)
+    {
+        <p class="loading"><em>No trainings done by the trainer</em></p>
+    }
+    else
+    {
+        <table class="styled-table">
+            <thead>
+                <tr>
+                    <th>Training ID</th>
+                    <th>Trainer ID</th>
+                    <th>Technology ID</th>
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var training in trainings)
+                {
+                    <tr>
+                        <td>@training.TrainingId</td>
+                        <td>@training.TrainerId</td>
+                        <td>@training.TechnologyId</td>
+                        <td>@training.StartDate.ToString("f")</td>
+                        <td>@training.EndDate.ToString("f")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+
+    <a href="/trainings" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .page-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+        .styled-table thead {
+            background-color: #1a3c6e;
+            color: white;
+        }
+
+        .styled-table th,
+        .styled-table td {
+            padding: 0.85rem 1rem;
+            text-align: left;
+        }
+
+        .styled-table tbody tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+            .styled-table tbody tr:hover {
+                background-color: #eaf2fb;
+            }
+
+    .back-link {
+        display: inline-block;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

@@ -1,0 +1,128 @@
+﻿@*
+@page "/trainings/details/{trainingid:int}"
+<h3>Details</h3>
+
+<label>Training ID:</label>
+<label>@training.TrainingId</label>
+<br />
+<label>Trainer ID:</label>
+<label>@training.TrainerId</label>
+<br />
+<label>Technology ID:</label>
+<label>@training.TechnologyId</label>
+<br />
+<label>Start Date:</label>
+<label>@training.StartDate</label>
+<br />
+<label>End Date:</label>
+<label>@training.EndDate</label>
+<br />
+<br />
+<a href="/trainings">Back to List</a>
+*@
+@page "/trainings/details/{trainingid:int}"
+
+<div class="details-wrapper">
+    <h3>Details</h3>
+
+    @if (training == null)
+    {
+        <p class="loading">Loading...</p>
+    }
+    else
+    {
+        <div class="details-block">
+            <div class="detail-row">
+                <label>Training ID:</label>
+                <span>@training.TrainingId</span>
+            </div>
+
+            <div class="detail-row">
+                <label>Trainer ID:</label>
+                <span>@training.TrainerId</span>
+            </div>
+
+            <div class="detail-row">
+                <label>Technology ID:</label>
+                <span>@training.TechnologyId</span>
+            </div>
+
+            <div class="detail-row">
+                <label>Start Date:</label>
+                <span>@training.StartDate.ToString("f")</span>
+            </div>
+
+            <div class="detail-row">
+                <label>End Date:</label>
+                <span>@training.EndDate.ToString("f")</span>
+            </div>
+        </div>
+    }
+
+    <a href="/trainings" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .details-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 600px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .details-block {
+        background-color: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .detail-row {
+        margin-bottom: 1rem;
+    }
+
+    label {
+        display: block;
+        font-weight: 600;
+        color: #1a3c6e;
+        margin-bottom: 0.3rem;
+    }
+
+    span {
+        display: block;
+        background-color: #eaf2fb;
+        padding: 0.6rem 1rem;
+        border-radius: 6px;
+        color: #1a3c6e;
+        font-weight: 500;
+    }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 1.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>

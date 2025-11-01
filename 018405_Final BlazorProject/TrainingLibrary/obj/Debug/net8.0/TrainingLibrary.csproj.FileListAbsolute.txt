@@ -1,0 +1,42 @@
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.deps.json
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.runtimeconfig.json
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.dll
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.pdb
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.AssemblyReference.cache
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfoInputs.cache
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfo.cs
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.CoreCompileInputs.cache
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.dll
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\refint\TrainingLibrary.dll
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.pdb
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.genruntimeconfig.cache
+C:\DotNet\Day11\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\ref\TrainingLibrary.dll
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.deps.json
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.runtimeconfig.json
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.dll
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.pdb
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.AssemblyReference.cache
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfoInputs.cache
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfo.cs
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.CoreCompileInputs.cache
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.dll
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\refint\TrainingLibrary.dll
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.pdb
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.genruntimeconfig.cache
+C:\DotNet\FinalProject\Zelis Training Portal Using Microservices\TrainingLibrary\obj\Debug\net8.0\ref\TrainingLibrary.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.deps.json
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.runtimeconfig.json
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\bin\Debug\net8.0\TrainingLibrary.pdb
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.AssemblyReference.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfoInputs.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.AssemblyInfo.cs
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.csproj.CoreCompileInputs.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\refint\TrainingLibrary.dll
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.pdb
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\TrainingLibrary.genruntimeconfig.cache
+C:\BLAZOR\018405_Final BlazorProject\TrainingLibrary\obj\Debug\net8.0\ref\TrainingLibrary.dll

@@ -1,0 +1,162 @@
+﻿@*
+@page "/trainers/delete/{TrainerId:int}"
+<h3>Delete</h3>
+
+@if (Trainer == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <table class="table">
+        <tr>
+            <th>Trainer Id</th>
+            <td>@Trainer.TrainerId</td>
+        </tr>
+        <tr>
+            <th>Trainer Name</th>
+            <td>@Trainer.TrainerName</td>
+        </tr>
+        <tr>
+            <th>Type</th>
+            <td>@Trainer.TrainerType</td>
+        </tr>
+        <tr>
+            <th>Email</th>
+            <td>@Trainer.Email</td>
+        </tr>
+        <tr>
+            <th>Phone</th>
+            <td>@Trainer.Phone</td>
+        </tr>
+    </table>
+    <button class="btn btn-danger" @onclick="DeleteTrainer">Delete Trainer</button>
+
+}
+
+<a href="/trainers">Back to List</a>
+*@
+@page "/trainers/delete/{TrainerId:int}"
+
+<div class="details-wrapper">
+    <h3>Delete</h3>
+
+    @if (Trainer == null)
+    {
+        <p class="loading">Loading...</p>
+    }
+    else
+    {
+        <table class="details-table">
+            <tr>
+                <th>Trainer Id</th>
+                <td>@Trainer.TrainerId</td>
+            </tr>
+            <tr>
+                <th>Trainer Name</th>
+                <td>@Trainer.TrainerName</td>
+            </tr>
+            <tr>
+                <th>Type</th>
+                <td>@Trainer.TrainerType</td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td>@Trainer.Email</td>
+            </tr>
+            <tr>
+                <th>Phone</th>
+                <td>@Trainer.Phone</td>
+            </tr>
+        </table>
+
+        <button class="btn-delete" @onclick="DeleteTrainer">Delete Trainer</button>
+    }
+
+    <a href="/trainers" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .details-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 700px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .loading {
+        font-style: italic;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .details-table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+        .details-table th {
+            background-color: #1a3c6e;
+            color: white;
+            padding: 0.85rem 1rem;
+            text-align: left;
+            width: 30%;
+        }
+
+        .details-table td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #e0e0e0;
+            background-color: #ffffff;
+        }
+
+        .details-table tr:hover td {
+            background-color: #eaf2fb;
+        }
+
+    .btn-delete {
+        background-color: #dc3545;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 6px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+        .btn-delete:hover {
+            background-color: #b02a37;
+        }
+
+    .back-link {
+        display: inline-block;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+</style>
+
+

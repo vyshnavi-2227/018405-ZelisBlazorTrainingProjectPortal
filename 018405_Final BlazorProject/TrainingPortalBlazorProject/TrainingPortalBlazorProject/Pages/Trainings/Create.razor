@@ -1,0 +1,192 @@
+﻿@*
+@page "/trainings/create"
+<h3>Create</h3>
+
+<EditForm Model="@training">
+    <DataAnnotationsValidator></DataAnnotationsValidator>
+    <ValidationSummary />
+    <label>Training ID: </label>
+    <InputNumber @bind-Value="training.TrainingId" />
+    <ValidationMessage For="@(() => training.TrainingId)" />
+    <br />
+    <label>Trainer ID: </label>
+    <InputSelect @bind-Value="training.TrainerId">
+        <option value="">-- Select Trainer --</option>
+
+        @foreach (var trainer in TrainerList)
+
+        {
+            <option value="@trainer.TrainerId">@trainer.TrainerName</option>
+
+        }
+    </InputSelect>
+    <ValidationMessage For="@(() => training.TrainerId)" />
+    <br />
+    <label>Technology ID: </label>
+    <InputSelect @bind-Value="training.TechnologyId">
+        <option value="">-- Select Technology --</option>
+
+        @foreach (var tech in TechnologyList)
+
+        {
+            <option value="@tech.TechnologyId">@tech.TechName</option>
+
+        }
+    </InputSelect>
+    <ValidationMessage For="@(() => training.TechnologyId)" />
+    <br />
+    <label>Start Date: </label>
+
+    @* <InputDate @bind-Value="training.StartDate" /> *@
+    @*<input type="datetime-local" @bind="training.StartDate" />
+    <ValidationMessage For="@(() => training.StartDate)" />
+    <br />
+    <label>End Date: </label> *@
+
+    @* <InputDate @bind-Value="training.EndDate" /> *@
+    @*<input type="datetime-local" @bind="training.EndDate" />
+    <ValidationMessage For="@(() => training.EndDate)" />
+    <br />
+    <button @onclick="SaveTraining">Save</button>
+</EditForm>
+<a href="/training">Back to List</a>
+*@
+@page "/trainings/create"
+
+<div class="form-wrapper">
+    <h3>Create</h3>
+
+    <EditForm Model="@training">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="form-group">
+            <label>Training ID:</label>
+            <InputNumber @bind-Value="training.TrainingId" class="input-control" />
+            <ValidationMessage For="@(() => training.TrainingId)" />
+        </div>
+
+        <div class="form-group">
+            <label>Trainer ID:</label>
+            <InputSelect @bind-Value="training.TrainerId" class="input-control">
+                <option value="">-- Select Trainer --</option>
+                @foreach (var trainer in TrainerList)
+                {
+                    <option value="@trainer.TrainerId">@trainer.TrainerName</option>
+                }
+            </InputSelect>
+            <ValidationMessage For="@(() => training.TrainerId)" />
+        </div>
+
+        <div class="form-group">
+            <label>Technology ID:</label>
+            <InputSelect @bind-Value="training.TechnologyId" class="input-control">
+                <option value="">-- Select Technology --</option>
+                @foreach (var tech in TechnologyList)
+                {
+                    <option value="@tech.TechnologyId">@tech.TechName</option>
+                }
+            </InputSelect>
+            <ValidationMessage For="@(() => training.TechnologyId)" />
+        </div>
+
+        <div class="form-group">
+            <label>Start Date:</label>
+            <input type="datetime-local" @bind="training.StartDate" class="input-control" />
+            <ValidationMessage For="@(() => training.StartDate)" />
+        </div>
+
+        <div class="form-group">
+            <label>End Date:</label>
+            <input type="datetime-local" @bind="training.EndDate" class="input-control" />
+            <ValidationMessage For="@(() => training.EndDate)" />
+        </div>
+
+        <button class="btn-submit" @onclick="SaveTraining">Save</button>
+    </EditForm>
+
+    <a href="/trainings" class="back-link">Back to List</a>
+</div>
+
+<style>
+    .form-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        max-width: 600px;
+        margin: auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .form-group {
+        margin-bottom: 1.2rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.4rem;
+        color: #1a3c6e;
+        font-weight: 500;
+    }
+
+    .input-control {
+        width: 100%;
+        padding: 0.6rem;
+        border: 1px solid #cfd8e3;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        background-color: #ffffff;
+    }
+
+        .input-control:focus {
+            outline: none;
+            border-color: #1a3c6e;
+            box-shadow: 0 0 0 2px rgba(26, 60, 110, 0.2);
+        }
+
+    .btn-submit {
+        background-color: #1a3c6e;
+        color: white;
+        padding: 0.6rem 1.2rem;
+        border: none;
+        border-radius: 6px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+        .btn-submit:hover {
+            background-color: #0f2a4c;
+        }
+
+    .back-link {
+        display: inline-block;
+        margin-top: 1.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+        text-align: center;
+        width: 100%;
+    }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+    .validation-message {
+        color: #dc3545;
+        font-size: 0.85rem;
+        margin-top: 0.3rem;
+    }
+</style>
+
+

@@ -1,0 +1,192 @@
+﻿@*
+@page "/employees"
+<h3>Index</h3>
+<a href="/employees/create">Create New</a>
+<h3>List of Employees</h3>
+<AuthorizeView>
+<Authorized>
+@if (Employees == null)
+
+{
+<p><em>Loading..........</em></p>
+
+}
+
+else
+
+{
+<table class="table">
+<thead>
+<tr>
+<th>Emp Id</th>
+<th>Name</th>
+<th>Designation</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody>
+
+            @foreach (var emp in Employees)
+
+            {
+                        <tr>
+                        <td>@emp.EmpId</td>
+                        <td>@emp.EmpName</td>
+                        <td>@emp.Designation</td>
+                        <td>@emp.Email</td>
+                        <td>@emp.Phone</td>
+ 
+                        <td>
+                        <a href="/employees/details/@emp.EmpId">Details</a>  |
+                        <a href="/employees/edit/@emp.EmpId">Edit</a>    |
+                        <a href="/employees/delete/@emp.EmpId">Delete</a>
+                        </td>
+ 
+                       </tr>
+
+                }
+</tbody>
+</table>
+
+}
+    </Authorized>
+    <NotAuthorized>
+        <p>You must be logged in to view data.</p>
+    </NotAuthorized>
+</AuthorizeView>
+*@
+@page "/employees"
+
+<div class="page-wrapper">
+    <h3>Index</h3>
+    <a href="/employees/create">Create New</a>
+
+    <h3>List of Employees</h3>
+    <AuthorizeView>
+        <Authorized>
+            @if (Employees == null)
+            {
+                <p><em>Loading..........</em></p>
+            }
+            else
+            {
+                <table class="table styled-table">
+                    <thead>
+                        <tr>
+                            <th>Emp Id</th>
+                            <th>Name</th>
+                            <th>Designation</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var emp in Employees)
+                        {
+                            <tr>
+                                <td>@emp.EmpId</td>
+                                <td>@emp.EmpName</td>
+                                <td>@emp.Designation</td>
+                                <td>@emp.Email</td>
+                                <td>@emp.Phone</td>
+                                <td>
+                                    <a href="/employees/details/@emp.EmpId">Details</a> |
+                                    <a href="/employees/edit/@emp.EmpId">Edit</a> |
+                                    <a href="/employees/delete/@emp.EmpId">Delete</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        </Authorized>
+        <NotAuthorized>
+            <p class="not-authorized">You must be logged in to view data.</p>
+        </NotAuthorized>
+    </AuthorizeView>
+</div>
+
+<style>
+    .page-wrapper {
+        background-color: #f0f4fa;
+        padding: 2rem;
+        border-radius: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h3 {
+        color: #1a3c6e;
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    a[href="/employees/create"] {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        padding: 0.6rem 1.2rem;
+        background-color: #1a3c6e;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: background-color 0.3s ease;
+    }
+
+        a[href="/employees/create"]:hover {
+            background-color: #0f2a4c;
+        }
+
+    .styled-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+        .styled-table thead {
+            background-color: #1a3c6e;
+            color: white;
+        }
+
+        .styled-table th,
+        .styled-table td {
+            padding: 0.85rem 1rem;
+            text-align: left;
+        }
+
+        .styled-table tbody tr {
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+            .styled-table tbody tr:hover {
+                background-color: #eaf2fb;
+            }
+
+    td a {
+        margin-right: 0.5rem;
+        color: #1a3c6e;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        td a:hover {
+            text-decoration: underline;
+        }
+
+    em {
+        font-style: italic;
+        color: #6c757d;
+    }
+
+    .not-authorized {
+        color: #dc3545;
+        font-weight: bold;
+    }
+</style>
